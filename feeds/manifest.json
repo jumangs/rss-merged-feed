@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-07T05:14:04.593337+00:00",
+  "generated_utc": "2026-12-08T09:01:48.285247+00:00",
   "title": "Merged Feed",
-  "total_sites": 16,
+  "total_sites": 15,
   "feeds": [
     {
       "host": "bellevuechristiancounseling.com",
@@ -25,12 +25,6 @@
       "host": "everettchristiancounseling.com",
       "slug": "everettchristiancounseling-com",
       "path": "feeds/everettchristiancounseling-com.xml",
-      "count": 10
-    },
-    {
-      "host": "greenlakecounseling.com",
-      "slug": "greenlakecounseling-com",
-      "path": "feeds/greenlakecounseling-com.xml",
       "count": 10
     },
     {
