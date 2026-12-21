@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-20T02:52:11.812706+00:00",
+  "generated_utc": "2026-12-21T03:08:58.185391+00:00",
   "title": "Merged Feed",
-  "total_sites": 16,
+  "total_sites": 15,
   "feeds": [
     {
       "host": "bellevuechristiancounseling.com",
@@ -92,12 +92,6 @@
       "slug": "texaschristiancounseling-com",
       "path": "feeds/texaschristiancounseling-com.xml",
       "count": 12
-    },
-    {
-      "host": "vancouverchristiancounseling.com",
-      "slug": "vancouverchristiancounseling-com",
-      "path": "feeds/vancouverchristiancounseling-com.xml",
-      "count": 10
     }
   ]
 }
