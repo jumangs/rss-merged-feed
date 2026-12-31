@@ -1,7 +1,7 @@
 {
-  "generated_utc": "2026-12-30T04:10:25.606627+00:00",
+  "generated_utc": "2026-12-31T04:21:19.858808+00:00",
   "title": "Merged Feed",
-  "total_sites": 14,
+  "total_sites": 15,
   "feeds": [
     {
       "host": "bellevuechristiancounseling.com",
@@ -43,6 +43,12 @@
       "host": "longviewchristiancounseling.com",
       "slug": "longviewchristiancounseling-com",
       "path": "feeds/longviewchristiancounseling-com.xml",
+      "count": 10
+    },
+    {
+      "host": "millcreekchristiancounseling.com",
+      "slug": "millcreekchristiancounseling-com",
+      "path": "feeds/millcreekchristiancounseling-com.xml",
       "count": 10
     },
     {
